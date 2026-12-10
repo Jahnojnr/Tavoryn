@@ -1,0 +1,1431 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tavoryn</title>
+    <!-- Bootstrap 5.3.3 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+            <!-- custom css -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+
+
+    <!-- PAGE BACKGROUND -->
+    <div class="site-shell">
+
+        <!-- =========================================
+     TAVORYN NAVIGATION SYSTEM
+========================================= -->
+
+<header class="site-header" id="siteHeader">
+
+    <nav class="navbar navbar-expand-lg tavoryn-navbar">
+
+        <div class="container-fluid px-lg-4">
+
+            <!-- BRAND -->
+            <a class="navbar-brand brand-logo" href="index.html">
+                <img src="image/logo.jpeg" alt="Tavoryn" class="brand-image" width="100">
+            </a>
+
+            <!-- MOBILE TOGGLE -->
+            <button
+                class="navbar-toggler custom-toggler"
+                type="button"
+                data-bs-toggle="offcanvas"
+                data-bs-target="#mainNavigation"
+                aria-controls="mainNavigation"
+                aria-label="Open navigation">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+
+            <!-- NAVIGATION DRAWER -->
+            <div
+                class="offcanvas-lg offcanvas-start nav-drawer"
+                tabindex="-1"
+                id="mainNavigation"
+                aria-labelledby="navigationTitle">
+
+                <!-- MOBILE DRAWER HEADER -->
+                <div class="offcanvas-header nav-drawer-header d-lg-none">
+
+                    <a href="index.html" class="brand-logo">
+                        <img src="image/logo.jpeg" alt="Tavoryn" class="brand-image" width="100"> 
+                    </a>
+
+                    <button
+                        type="button"
+                        class="drawer-close"
+                        data-bs-dismiss="offcanvas"
+                        data-bs-target="#mainNavigation"
+                        aria-label="Close navigation">
+
+                        <i class="bi bi-x-lg"></i>
+
+                    </button>
+
+                </div>
+
+
+                <div class="offcanvas-body nav-drawer-body">
+
+                    <div class="mobile-nav-intro d-lg-none">
+                        <span>EXPLORE TAVORYN</span>
+                        <h5>Ideas. Intelligence. Growth.</h5>
+                    </div>
+
+
+                    <ul class="navbar-nav mx-auto align-items-lg-center">
+
+                        <li class="nav-item">
+                            <a class="nav-link active" href="index.html">
+                                Home
+                            </a>
+                        </li>
+
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">
+                                About
+                            </a>
+                        </li>
+
+
+                        <!-- SERVICES MEGA MENU -->
+                        <li class="nav-item dropdown services-dropdown">
+
+                            <a
+                                class="nav-link dropdown-toggle desktop-services-link"
+                                href="services.html"
+                                role="button"
+                                data-bs-toggle="dropdown"
+                                data-bs-auto-close="outside"
+                                aria-expanded="false">
+
+                                Services
+                                <i class="bi bi-chevron-down"></i>
+
+                            </a>
+
+
+                            <!-- DESKTOP MEGA MENU -->
+                            <div class="dropdown-menu mega-menu">
+
+                                <div class="mega-menu-inner">
+
+                                    <!-- LEFT INTRO -->
+                                    <div class="mega-intro">
+
+                                        <span class="mega-eyebrow">
+                                            WHAT WE DO
+                                        </span>
+
+                                        <h3>
+                                            Strategies built around
+                                            <span>real growth.</span>
+                                        </h3>
+
+                                        <p>
+                                            We combine research, digital
+                                            intelligence and strategic
+                                            execution to help businesses
+                                            strengthen their online presence.
+                                        </p>
+
+                                        <a href="services.html" class="mega-explore">
+                                            Explore all services
+                                            <i class="bi bi-arrow-up-right"></i>
+                                        </a>
+
+                                    </div>
+
+
+                                    <!-- MIDDLE SERVICES -->
+                                    <div class="mega-services">
+
+                                        <span class="mega-eyebrow">
+                                            OUR EXPERTISE
+                                        </span>
+
+                                        <a href="services.html#seo" class="mega-service-item">
+
+                                            <span class="mega-service-icon">
+                                                <i class="bi bi-search"></i>
+                                            </span>
+
+                                            <span>
+                                                <strong>Search Engine Optimisation</strong>
+                                                <small>Improve search visibility and organic reach.</small>
+                                            </span>
+
+                                            <i class="bi bi-arrow-up-right service-arrow"></i>
+
+                                        </a>
+
+
+                                        <a href="services.html#content" class="mega-service-item">
+
+                                            <span class="mega-service-icon">
+                                                <i class="bi bi-file-earmark-text"></i>
+                                            </span>
+
+                                            <span>
+                                                <strong>Content Strategy</strong>
+                                                <small>Build meaningful content that connects.</small>
+                                            </span>
+
+                                            <i class="bi bi-arrow-up-right service-arrow"></i>
+
+                                        </a>
+
+
+                                        <a href="services.html#social" class="mega-service-item">
+
+                                            <span class="mega-service-icon">
+                                                <i class="bi bi-share"></i>
+                                            </span>
+
+                                            <span>
+                                                <strong>Social Media Strategy</strong>
+                                                <small>Develop stronger audience relationships.</small>
+                                            </span>
+
+                                            <i class="bi bi-arrow-up-right service-arrow"></i>
+
+                                        </a>
+
+
+                                        <a href="services.html#marketing" class="mega-service-item">
+
+                                            <span class="mega-service-icon">
+                                                <i class="bi bi-megaphone"></i>
+                                            </span>
+
+                                            <span>
+                                                <strong>Digital Marketing</strong>
+                                                <small>Connect campaigns with business objectives.</small>
+                                            </span>
+
+                                            <i class="bi bi-arrow-up-right service-arrow"></i>
+
+                                        </a>
+
+
+                                        <a href="services.html#research" class="mega-service-item">
+
+                                            <span class="mega-service-icon">
+                                                <i class="bi bi-graph-up"></i>
+                                            </span>
+
+                                            <span>
+                                                <strong>Research & Intelligence</strong>
+                                                <small>Make informed decisions through insight.</small>
+                                            </span>
+
+                                            <i class="bi bi-arrow-up-right service-arrow"></i>
+
+                                        </a>
+
+                                    </div>
+
+
+                                    <!-- RIGHT FEATURED SERVICE -->
+                                    <div class="mega-feature">
+
+                                        <div class="mega-feature-image">
+
+                                            <img
+                                                src="image/website/strategy-session.jpg"
+                                                alt="Tavoryn strategic research session">
+
+                                            <span class="mega-feature-tag">
+                                                FEATURED EXPERTISE
+                                            </span>
+
+                                        </div>
+
+                                        <div class="mega-feature-content">
+
+                                            <span>OUR SPECIALIST PRACTICE</span>
+
+                                            <h5>
+                                                Search visibility,
+                                                engineered strategically.
+                                            </h5>
+
+                                            <a href="services.html#seo">
+                                                Discover our SEO approach
+                                                <i class="bi bi-arrow-right"></i>
+                                            </a>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- MOBILE SERVICES ACCORDION -->
+                            <div class="mobile-service-list d-lg-none">
+
+                                <a href="services.html#seo">
+                                    Search Engine Optimisation
+                                </a>
+
+                                <a href="services.html#content">
+                                    Content Strategy
+                                </a>
+
+                                <a href="services.html#social">
+                                    Social Media Strategy
+                                </a>
+
+                                <a href="services.html#marketing">
+                                    Digital Marketing
+                                </a>
+
+                                <a href="services.html#research">
+                                    Research & Intelligence
+                                </a>
+
+                                <a href="services.html" class="view-all-services">
+                                    View all services
+                                    <i class="bi bi-arrow-up-right"></i>
+                                </a>
+
+                            </div>
+
+                        </li>
+
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="research.html">
+                                Research
+                            </a>
+                        </li>
+
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="academy.html">
+                                Academy
+                            </a>
+                        </li>
+
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="case-studies.html">
+                                Case Studies
+                            </a>
+                        </li>
+
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="journal.html">
+                                Journal
+                            </a>
+                        </li>
+
+                    </ul>
+
+
+                    <!-- DESKTOP CONTACT -->
+                    <div class="nav-action d-none d-lg-block">
+
+                        <a href="contact.html" class="nav-contact-btn">
+                            Let's Talk
+                            <i class="bi bi-arrow-up-right"></i>
+                        </a>
+
+                    </div>
+
+
+                    <!-- MOBILE DRAWER FOOTER -->
+                    <div class="mobile-drawer-footer d-lg-none">
+
+                        <span>HAVE A PROJECT IN MIND?</span>
+
+                        <a href="contact.html" class="drawer-contact-btn">
+                            Let's Work Together
+                            <i class="bi bi-arrow-up-right"></i>
+                        </a>
+
+                        <div class="drawer-socials">
+                            <a href="#" aria-label="LinkedIn">
+                                <i class="bi bi-linkedin"></i>
+                            </a>
+
+                            <a href="#" aria-label="Instagram">
+                                <i class="bi bi-instagram"></i>
+                            </a>
+
+                            <a href="#" aria-label="X">
+                                <i class="bi bi-twitter-x"></i>
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+</header>
+
+        <!-- HERO SECTION -->
+        <main>
+
+            <section class="hero-section" id="home">
+
+                <!-- BACKGROUND DECORATION -->
+                <div class="hero-background-shape shape-one"></div>
+                <div class="hero-background-shape shape-two"></div>
+
+                <div class="container-fluid hero-container">
+
+                    <div class="row align-items-center g-0">
+
+                        <!-- LEFT CONTENT -->
+                        <div class="col-lg-6 hero-content-column">
+
+                            <div class="hero-content">
+
+                                <div class="hero-eyebrow" data-reveal>
+                                    <span class="eyebrow-line"></span>
+                                    <span>RESEARCH-LED DIGITAL MARKETING AGENCY</span>
+                                </div>
+
+                                <h1 class="hero-title" data-reveal>
+                                    Understanding
+                                    <span class="title-highlight">visibility.</span>
+
+                                    Engineering
+                                    <span class="title-highlight">growth.</span>
+                                </h1>
+
+                                <p class="hero-description" data-reveal>
+                                    We help ambitious businesses build stronger digital
+                                    visibility through research, strategic thinking and
+                                    intelligent digital marketing.
+                                </p>
+
+                                <!-- BUTTONS -->
+                                <div class="hero-actions" data-reveal>
+
+                                    <a href="#contact" class="btn-primary-custom">
+                                        Start a Conversation
+                                        <i class="bi bi-arrow-up-right"></i>
+                                    </a>
+
+                                    <a href="#services" class="btn-secondary-custom">
+                                        Explore Our Services
+                                        <i class="bi bi-arrow-down-right"></i>
+                                    </a>
+
+                                </div>
+
+                                <!-- CATEGORY PILLS -->
+                                <div class="hero-tags" data-reveal>
+
+                                    <span>SEO Strategy</span>
+                                    <span>Content Intelligence</span>
+                                    <span>Digital Marketing</span>
+                                    <span>Market Research</span>
+                                    <span>Audience Growth</span>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- RIGHT VISUAL -->
+                        <div class="col-lg-6 hero-visual-column">
+
+                            <div class="hero-visual">
+
+                                <!-- ABSTRACT CIRCLES -->
+                                <div class="visual-orbit orbit-one"></div>
+                                <div class="visual-orbit orbit-two"></div>
+
+                                <!-- MAIN IMAGE -->
+                                <div class="hero-image-wrapper">
+
+                                    <div class="hero-image-glow"></div>
+
+                                    <img src="image/website/pexels-yusuf-kayode-158526052-11507572.PNG"
+                                        alt="Tavoryn digital strategy professional" class="hero-person-image"
+                                        fetchpriority="high">
+
+                                </div>
+
+                                <!-- FLOATING RESEARCH CARD -->
+                                <div class="floating-card research-card">
+
+                                   
+
+                                    <div>
+                                        <small>OUR APPROACH</small>
+                                        <h6>Research First</h6>
+                                        <p>Evidence before assumptions.</p>
+                                    </div>
+
+                                </div>
+
+
+                                <!-- FLOATING STRATEGY CARD -->
+                                
+
+
+                                <!-- DECORATIVE ICON -->
+                                <div class="hero-floating-icon floating-icon-one">
+                                    <i class="bi bi-stars"></i>
+                                </div>
+
+                                <div class="hero-floating-icon floating-icon-two">
+                                    <i class="bi bi-diagram-3"></i>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- BOTTOM ACCENT -->
+                <div class="hero-bottom-accent"></div>
+
+            </section>
+
+
+
+
+<!-- =========================================
+     ABOUT TAVORYN + WHO WE WORK WITH
+========================================= -->
+
+<section class="about-section" id="about">
+
+    <div class="container-fluid about-container">
+
+        <div class="row align-items-center g-5">
+
+            <!-- LEFT: EDITORIAL IMAGE COLLAGE -->
+            <div class="col-lg-5">
+
+                <div class="about-visual" data-reveal>
+
+                    <!-- MAIN IMAGE -->
+                    <div class="about-image about-image-main">
+                        <img
+                            src="image/website/D86C3E83-4B51-4391-816E-C7D51AD0A04E (1).png"
+                            alt="Tavoryn strategy and research session"
+                            loading="lazy">
+                    </div>
+
+                    <!-- TOP DECORATIVE IMAGE -->
+                    <div class="about-image about-image-secondary">
+                        <img
+                            src="image/website/team-collaboration.jpg"
+                            alt="Collaborative business strategy meeting"
+                            loading="lazy">
+                    </div>
+
+                    <!-- BOTTOM IMAGE -->
+                    <div class="about-image about-image-small">
+                        <img
+                            src="image/website/team-workshop.jpg"
+                            alt="Tavoryn founder and digital strategy professional"
+                            loading="lazy">
+                    </div>
+
+                    <!-- CIRCULAR BRAND ELEMENT -->
+                    <div class="about-round-badge">
+                        <div class="about-badge-inner">
+                            <i class="bi bi-arrow-up-right"></i>
+                            <span>RESEARCH</span>
+                            <span>STRATEGY</span>
+                            <span>GROWTH</span>
+                        </div>
+                    </div>
+
+                    <!-- FLOATING LABEL -->
+                    <div class="about-floating-label">
+                        <span class="about-label-dot"></span>
+                        <div>
+                            <strong>Evidence-led thinking</strong>
+                            <small>Our approach to every project</small>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT: ABOUT CONTENT -->
+            <div class="col-lg-7">
+
+                <div class="about-content" data-reveal>
+
+                    <!-- SECTION LABEL -->
+                    <div class="section-eyebrow">
+                        <span class="section-eyebrow-line"></span>
+                        ABOUT TAVORYN
+                    </div>
+
+
+                    <h2 class="about-heading">
+                        A research-led agency,
+                        <span>built to be useful.</span>
+                    </h2>
+
+
+                    <p class="about-description">
+                        Tavoryn brings search intelligence and strategic
+                        thinking into the channels where your audience
+                        looks, learns and decides.
+
+                        Founded by Shalom Peter, CEO and Lead SEO Strategist,
+                        we help businesses make better digital decisions
+                        through research, clarity and purposeful execution.
+                    </p>
+
+
+                    <!-- CORE VALUES -->
+                    <div class="about-values">
+
+                        <div class="about-value">
+
+                            <span class="about-value-icon">
+                                <i class="bi bi-search"></i>
+                            </span>
+
+                            <div>
+                                <h6>Research</h6>
+                                <p>
+                                    Evidence shapes every recommendation
+                                    we make.
+                                </p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="about-value">
+
+                            <span class="about-value-icon">
+                                <i class="bi bi-lightbulb"></i>
+                            </span>
+
+                            <div>
+                                <h6>Clarity</h6>
+                                <p>
+                                    Complex subjects explained in
+                                    practical, understandable ways.
+                                </p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="about-value">
+
+                            <span class="about-value-icon">
+                                <i class="bi bi-diagram-3"></i>
+                            </span>
+
+                            <div>
+                                <h6>Strategy</h6>
+                                <p>
+                                    Every activity connects to a clear
+                                    business objective.
+                                </p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="about-value">
+
+                            <span class="about-value-icon">
+                                <i class="bi bi-graph-up-arrow"></i>
+                            </span>
+
+                            <div>
+                                <h6>Improvement</h6>
+                                <p>
+                                    We measure, learn and refine
+                                    our work continuously.
+                                </p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- ABOUT CTA -->
+                    <a href="about.html" class="about-cta">
+                        Discover More About Us
+                        <i class="bi bi-arrow-up-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =====================================
+             WHO WE WORK WITH
+        ====================================== -->
+
+       
+<!-- =========================================
+     WHO WE WORK WITH - EDITORIAL CAROUSEL
+========================================= -->
+
+<section class="who-showcase" id="who-we-work-with">
+
+    <div class="who-showcase-container">
+
+        <!-- LEFT CONTENT PANEL -->
+        <div class="who-showcase-info" data-reveal>
+
+            <div class="section-eyebrow">
+                <span class="section-eyebrow-line"></span>
+                WHO WE WORK WITH
+            </div>
+
+            <h2 class="who-showcase-title">
+                Different ambitions.
+                <span>One strategic partner.</span>
+            </h2>
+
+            <p class="who-showcase-description">
+                Every business has a different journey. We work with
+                ambitious organisations, emerging brands and
+                professionals to build meaningful digital visibility
+                and sustainable growth.
+            </p>
+
+            <p class="who-showcase-hint">
+                Explore the businesses and people we work with.
+            </p>
+
+            <!-- NAVIGATION -->
+            <div class="who-carousel-controls">
+
+                <button class="who-arrow who-prev"
+                    type="button"
+                    aria-label="Previous category"
+                    disabled>
+                    <i class="bi bi-arrow-left"></i>
+                </button>
+
+                <button class="who-arrow who-next"
+                    type="button"
+                    aria-label="Next category">
+                    <i class="bi bi-arrow-right"></i>
+                </button>
+
+                <div class="who-carousel-counter">
+                    <span id="whoCurrent">01</span>
+                    <span class="counter-divider"></span>
+                    <span id="whoTotal">06</span>
+                </div>
+
+            </div>
+
+            <div class="who-progress">
+                <span id="whoProgress"></span>
+            </div>
+
+        </div>
+
+
+        <!-- RIGHT IMAGE CAROUSEL -->
+        <div class="who-showcase-visual">
+
+            <div class="who-carousel-viewport">
+
+                <div class="who-carousel-track" id="whoCarouselTrack">
+
+
+                    <!-- 01 STARTUPS -->
+                    <article class="who-image-card">
+
+                        <img src="image/website/digital-team.jpg"
+                            alt="Startup founders collaborating"
+                            loading="lazy">
+
+                        <div class="who-image-overlay"></div>
+
+                        <div class="who-image-content">
+
+                            <span class="who-image-number">01 / 06</span>
+
+                            <div>
+                                <span class="who-image-category">
+                                    EMERGING BUSINESSES
+                                </span>
+
+                                <h3>Startups</h3>
+
+                                <p>
+                                    Building visibility, establishing
+                                    credibility and reaching the right
+                                    early customers.
+                                </p>
+                            </div>
+
+                            <span class="who-image-arrow">
+                                <i class="bi bi-arrow-up-right"></i>
+                            </span>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- 02 SMEs -->
+                    <article class="who-image-card">
+
+                        <img src="image/website/analytics-workspace.jpg"
+                            alt="Small business owners"
+                            loading="lazy">
+
+                        <div class="who-image-overlay"></div>
+
+                        <div class="who-image-content">
+
+                            <span class="who-image-number">02 / 06</span>
+
+                            <div>
+                                <span class="who-image-category">
+                                    SMALL & MEDIUM BUSINESSES
+                                </span>
+
+                                <h3>SMEs</h3>
+
+                                <p>
+                                    Creating stronger digital foundations
+                                    and more effective marketing systems.
+                                </p>
+                            </div>
+
+                            <span class="who-image-arrow">
+                                <i class="bi bi-arrow-up-right"></i>
+                            </span>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- 03 GROWING BUSINESSES -->
+                    <article class="who-image-card">
+
+                        <img src="image/website/content-planning.jpg"
+                            alt="Growing business team"
+                            loading="lazy">
+
+                        <div class="who-image-overlay"></div>
+
+                        <div class="who-image-content">
+
+                            <span class="who-image-number">03 / 06</span>
+
+                            <div>
+                                <span class="who-image-category">
+                                    BUSINESS EXPANSION
+                                </span>
+
+                                <h3>Growing Businesses</h3>
+
+                                <p>
+                                    Improving search visibility,
+                                    attracting enquiries and expanding
+                                    market reach.
+                                </p>
+                            </div>
+
+                            <span class="who-image-arrow">
+                                <i class="bi bi-arrow-up-right"></i>
+                            </span>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- 04 ORGANISATIONS -->
+                    <article class="who-image-card">
+
+                        <img src="image/website/meeting-room.jpg"
+                            alt="Established organisation professionals"
+                            loading="lazy">
+
+                        <div class="who-image-overlay"></div>
+
+                        <div class="who-image-content">
+
+                            <span class="who-image-number">04 / 06</span>
+
+                            <div>
+                                <span class="who-image-category">
+                                    CORPORATE & INSTITUTIONAL
+                                </span>
+
+                                <h3>Organisations</h3>
+
+                                <p>
+                                    Strengthening market positioning,
+                                    digital strategy and brand authority.
+                                </p>
+                            </div>
+
+                            <span class="who-image-arrow">
+                                <i class="bi bi-arrow-up-right"></i>
+                            </span>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- 05 EXPANDING BUSINESSES -->
+                    <article class="who-image-card">
+
+                        <img src="image/website/learning-session.jpg"
+                            alt="International business professionals"
+                            loading="lazy">
+
+                        <div class="who-image-overlay"></div>
+
+                        <div class="who-image-content">
+
+                            <span class="who-image-number">05 / 06</span>
+
+                            <div>
+                                <span class="who-image-category">
+                                    NEW MARKETS
+                                </span>
+
+                                <h3>Expanding Businesses</h3>
+
+                                <p>
+                                    Reaching new audiences and creating
+                                    visibility across emerging markets.
+                                </p>
+                            </div>
+
+                            <span class="who-image-arrow">
+                                <i class="bi bi-arrow-up-right"></i>
+                            </span>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- 06 PROFESSIONALS -->
+                    <article class="who-image-card">
+
+                        <img src="image/website/team-workshop.jpg"
+                            alt="Professionals learning together"
+                            loading="lazy">
+
+                        <div class="who-image-overlay"></div>
+
+                        <div class="who-image-content">
+
+                            <span class="who-image-number">06 / 06</span>
+
+                            <div>
+                                <span class="who-image-category">
+                                    KNOWLEDGE & DEVELOPMENT
+                                </span>
+
+                                <h3>Teams & Professionals</h3>
+
+                                <p>
+                                    Equipping people with practical
+                                    marketing knowledge and skills.
+                                </p>
+                            </div>
+
+                            <span class="who-image-arrow">
+                                <i class="bi bi-arrow-up-right"></i>
+                            </span>
+
+                        </div>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+    </div>
+
+</section>
+
+<!-- OUR STANDARDS -->
+<section class="tav-standards-section" id="our-standards">
+    <div class="container">
+        <div class="tav-standards-layout">
+
+            <div class="tav-standards-intro" data-tav-reveal>
+                <span class="tav-eyebrow">
+                    <span class="tav-eyebrow-line"></span>
+                    THE TAVORYN STANDARD
+                </span>
+
+                <h2>Built on honest standards, <span>not big promises.</span></h2>
+
+                <p>
+                    We would rather earn your trust than win a pitch
+                    with claims we cannot support.
+                </p>
+
+                <div class="tav-standards-visual">
+                    <div class="tav-visual-orbit orbit-one"></div>
+                    <div class="tav-visual-orbit orbit-two"></div>
+                    <div class="tav-visual-orbit orbit-three"></div>
+
+                    <div class="tav-visual-center">
+                        <i class="bi bi-shield-check"></i>
+                        <span>TRUST</span>
+                    </div>
+
+                    <span class="tav-orbit-node node-one">
+                        <i class="bi bi-search"></i>
+                    </span>
+                    <span class="tav-orbit-node node-two">
+                        <i class="bi bi-bar-chart-line"></i>
+                    </span>
+                    <span class="tav-orbit-node node-three">
+                        <i class="bi bi-check2-circle"></i>
+                    </span>
+                </div>
+
+                <div class="tav-standards-footnote">
+                    <span class="tav-status-dot"></span>
+                    Evidence before promises. Clarity at every step.
+                </div>
+            </div>
+
+            <div class="tav-standards-list">
+
+                <article class="tav-standard-item" data-tav-reveal>
+                    <div class="tav-standard-number">01</div>
+                    <div class="tav-standard-icon">
+                        <i class="bi bi-clipboard-data"></i>
+                    </div>
+                    <div class="tav-standard-copy">
+                        <h3>Evidence-led recommendations</h3>
+                        <p>
+                            Every recommendation is traceable to evidence,
+                            research and relevant data — never guesswork.
+                        </p>
+                    </div>
+                    <i class="bi bi-arrow-up-right tav-standard-arrow"></i>
+                </article>
+
+                <article class="tav-standard-item" data-tav-reveal>
+                    <div class="tav-standard-number">02</div>
+                    <div class="tav-standard-icon">
+                        <i class="bi bi-file-earmark-lock"></i>
+                    </div>
+                    <div class="tav-standard-copy">
+                        <h3>Respect for client permission</h3>
+                        <p>
+                            Case studies are published only when the
+                            work is genuine and permission has been given.
+                        </p>
+                    </div>
+                    <i class="bi bi-arrow-up-right tav-standard-arrow"></i>
+                </article>
+
+                <article class="tav-standard-item" data-tav-reveal>
+                    <div class="tav-standard-number">03</div>
+                    <div class="tav-standard-icon">
+                        <i class="bi bi-shield-fill-check"></i>
+                    </div>
+                    <div class="tav-standard-copy">
+                        <h3>No fabricated results. Ever.</h3>
+                        <p>
+                            We do not manufacture numbers, exaggerate
+                            performance or promise outcomes we cannot control.
+                        </p>
+                    </div>
+                    <i class="bi bi-arrow-up-right tav-standard-arrow"></i>
+                </article>
+
+                <article class="tav-standard-item" data-tav-reveal>
+                    <div class="tav-standard-number">04</div>
+                    <div class="tav-standard-icon">
+                        <i class="bi bi-calendar2-check"></i>
+                    </div>
+                    <div class="tav-standard-copy">
+                        <h3>Clarity from the beginning</h3>
+                        <p>
+                            Every engagement has clear scope, timelines
+                            and exclusions, so expectations are understood.
+                        </p>
+                    </div>
+                    <i class="bi bi-arrow-up-right tav-standard-arrow"></i>
+                </article>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- WHAT WE DO -->
+<section class="tav-services-section" id="what-we-do">
+    <div class="container">
+
+        <div class="tav-services-heading" data-tav-reveal>
+            <div>
+                <span class="tav-eyebrow">
+                    <span class="tav-eyebrow-line"></span>
+                    WHAT WE DO
+                </span>
+
+                <h2>Strategy-led services<br>
+                    designed to <span>drive real results.</span>
+                </h2>
+            </div>
+
+            <div class="tav-services-heading-side">
+                <p>
+                    We do not run disconnected campaigns. We build
+                    joined-up digital marketing, with search at the centre.
+                </p>
+                <a href="services.html" class="tav-services-link">
+                    Explore all services
+                    <i class="bi bi-arrow-up-right"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="tav-services-grid">
+
+            <!-- FEATURED SERVICE -->
+            <a href="services/seo.html"
+               class="tav-service-card tav-service-featured"
+               data-tav-reveal>
+
+                <div class="tav-service-card-top">
+                    <span class="tav-service-index">01 / SPECIALIST PRACTICE</span>
+                    <span class="tav-service-icon">
+                        <i class="bi bi-search"></i>
+                    </span>
+                </div>
+
+                <div class="tav-service-featured-content">
+                    <div class="tav-service-featured-graphic">
+                        <div class="tav-search-ring ring-a"></div>
+                        <div class="tav-search-ring ring-b"></div>
+                        <div class="tav-search-ring ring-c"></div>
+                        <div class="tav-search-core">
+                            <i class="bi bi-search"></i>
+                        </div>
+                        <span class="tav-search-node search-node-a"></span>
+                        <span class="tav-search-node search-node-b"></span>
+                        <span class="tav-search-node search-node-c"></span>
+                    </div>
+
+                    <div class="tav-service-text">
+                        <span class="tav-service-label">OUR CORE EXPERTISE</span>
+                        <h3>Search Engine<br>Optimisation</h3>
+                        <p>
+                            Audits, technical SEO, keyword research and
+                            search-led growth that improves how people
+                            discover your business.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="tav-service-card-bottom">
+                    <span>Explore SEO</span>
+                    <span class="tav-service-arrow"><i class="bi bi-arrow-up-right"></i></span>
+                </div>
+            </a>
+
+
+            <!-- CONTENT STRATEGY -->
+            <a href="services/content-strategy.html"
+               class="tav-service-card"
+               data-tav-reveal>
+                <div class="tav-service-card-top">
+                    <span class="tav-service-index">02</span>
+                    <span class="tav-service-icon">
+                        <i class="bi bi-journal-richtext"></i>
+                    </span>
+                </div>
+
+                <div class="tav-service-card-art tav-art-content">
+                    <div class="tav-content-paper">
+                        <span></span><span></span><span></span>
+                        <div class="tav-paper-highlight"></div>
+                        <span></span><span></span>
+                    </div>
+                    <i class="bi bi-pencil-square tav-art-floating"></i>
+                </div>
+
+                <div class="tav-service-text">
+                    <h3>Content Strategy<br>& Articles</h3>
+                    <p>
+                        Content planned for usefulness, clarity and
+                        performance — not volume alone.
+                    </p>
+                </div>
+
+                <div class="tav-service-card-bottom">
+                    <span>Explore service</span>
+                    <span class="tav-service-arrow"><i class="bi bi-arrow-up-right"></i></span>
+                </div>
+            </a>
+
+
+            <!-- SOCIAL MEDIA -->
+            <a href="services/social-media.html"
+               class="tav-service-card"
+               data-tav-reveal>
+                <div class="tav-service-card-top">
+                    <span class="tav-service-index">03</span>
+                    <span class="tav-service-icon">
+                        <i class="bi bi-share"></i>
+                    </span>
+                </div>
+
+                <div class="tav-service-card-art tav-art-social">
+                    <div class="tav-social-orbit social-orbit-one"></div>
+                    <div class="tav-social-orbit social-orbit-two"></div>
+                    <span class="tav-social-node social-node-one"><i class="bi bi-instagram"></i></span>
+                    <span class="tav-social-node social-node-two"><i class="bi bi-linkedin"></i></span>
+                    <span class="tav-social-node social-node-three"><i class="bi bi-play-fill"></i></span>
+                    <span class="tav-social-node social-node-four"><i class="bi bi-chat-dots"></i></span>
+                    <div class="tav-social-center"><i class="bi bi-broadcast"></i></div>
+                </div>
+
+                <div class="tav-service-text">
+                    <h3>Social Media<br>Strategy</h3>
+                    <p>
+                        Strategy, content and community, with
+                        platform-specific optimisation.
+                    </p>
+                </div>
+
+                <div class="tav-service-card-bottom">
+                    <span>Explore service</span>
+                    <span class="tav-service-arrow"><i class="bi bi-arrow-up-right"></i></span>
+                </div>
+            </a>
+
+
+            <!-- DIGITAL MARKETING -->
+            <a href="services/digital-marketing.html"
+               class="tav-service-card"
+               data-tav-reveal>
+                <div class="tav-service-card-top">
+                    <span class="tav-service-index">04</span>
+                    <span class="tav-service-icon">
+                        <i class="bi bi-megaphone"></i>
+                    </span>
+                </div>
+
+                <div class="tav-service-card-art tav-art-campaign">
+                    <div class="tav-campaign-window">
+                        <div class="tav-campaign-topline"></div>
+                        <div class="tav-campaign-chart">
+                            <span></span><span></span><span></span>
+                            <span></span><span></span><span></span>
+                        </div>
+                        <div class="tav-campaign-line"></div>
+                    </div>
+                    <i class="bi bi-graph-up-arrow tav-campaign-float"></i>
+                </div>
+
+                <div class="tav-service-text">
+                    <h3>Digital Marketing<br>& Campaigns</h3>
+                    <p>
+                        Channel planning, paid advertising within scope,
+                        and reporting that drives improvement.
+                    </p>
+                </div>
+
+                <div class="tav-service-card-bottom">
+                    <span>Explore service</span>
+                    <span class="tav-service-arrow"><i class="bi bi-arrow-up-right"></i></span>
+                </div>
+            </a>
+
+
+            <!-- RESEARCH -->
+            <a href="services/research-strategy.html"
+               class="tav-service-card"
+               data-tav-reveal>
+                <div class="tav-service-card-top">
+                    <span class="tav-service-index">05</span>
+                    <span class="tav-service-icon">
+                        <i class="bi bi-diagram-3"></i>
+                    </span>
+                </div>
+
+                <div class="tav-service-card-art tav-art-research">
+                    <div class="tav-research-grid"></div>
+                    <div class="tav-research-center">
+                        <i class="bi bi-lightbulb"></i>
+                    </div>
+                    <span class="tav-research-point point-one"></span>
+                    <span class="tav-research-point point-two"></span>
+                    <span class="tav-research-point point-three"></span>
+                    <span class="tav-research-point point-four"></span>
+                </div>
+
+                <div class="tav-service-text">
+                    <h3>Research<br>& Strategy</h3>
+                    <p>
+                        Market, audience and competitor research
+                        that guides better decisions.
+                    </p>
+                </div>
+
+                <div class="tav-service-card-bottom">
+                    <span>Explore service</span>
+                    <span class="tav-service-arrow"><i class="bi bi-arrow-up-right"></i></span>
+                </div>
+            </a>
+
+        </div>
+
+        <div class="tav-services-bottom-note" data-tav-reveal>
+            <span class="tav-status-dot"></span>
+            <p>
+                One connected approach. Research, strategy, execution
+                and measurement working together.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+        </main>
+
+    </div>
+
+    
+
+<!-- =========================================
+     MOBILE BOTTOM NAVIGATION
+========================================= -->
+
+<nav class="mobile-bottom-nav d-lg-none" aria-label="Mobile navigation">
+
+    <a href="index.html" class="bottom-nav-item active">
+
+        <span class="bottom-nav-icon">
+            <i class="bi bi-house-door"></i>
+        </span>
+
+        <span>Home</span>
+
+    </a>
+
+
+    <a href="services.html" class="bottom-nav-item">
+
+        <span class="bottom-nav-icon">
+            <i class="bi bi-grid"></i>
+        </span>
+
+        <span>Services</span>
+
+    </a>
+
+
+    <a href="research.html" class="bottom-nav-item">
+
+        <span class="bottom-nav-icon">
+            <i class="bi bi-journal-richtext"></i>
+        </span>
+
+        <span>Research</span>
+
+    </a>
+
+
+    <a href="academy.html" class="bottom-nav-item">
+
+        <span class="bottom-nav-icon">
+            <i class="bi bi-mortarboard"></i>
+        </span>
+
+        <span>Academy</span>
+
+    </a>
+
+
+    <button
+        type="button"
+        class="bottom-nav-item bottom-more-btn"
+        data-bs-toggle="offcanvas"
+        data-bs-target="#mainNavigation"
+        aria-controls="mainNavigation">
+
+        <span class="bottom-nav-icon">
+            <i class="bi bi-grid-3x3-gap"></i>
+        </span>
+
+        <span>More</span>
+
+    </button>
+
+</nav>
+    <!-- BOOTSTRAP JAVASCRIPT -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
