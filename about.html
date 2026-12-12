@@ -1,0 +1,1385 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Tavoryn </title>
+    <!-- Bootstrap 5.3.3 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="shortcut icon" href="image/favicon_light.jpeg" type="image/x-icon">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+            <!-- custom css -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+
+
+    <!-- PAGE BACKGROUND -->
+    <div class="site-shell">
+
+        <!-- =========================================
+     TAVORYN NAVIGATION SYSTEM
+========================================= -->
+
+<header class="site-header" id="siteHeader">
+
+    <nav class="navbar navbar-expand-lg tavoryn-navbar">
+
+        <div class="container-fluid px-lg-4">
+
+            <!-- BRAND -->
+            <a class="navbar-brand brand-logo" href="index.html">
+                <img src="image/logo_main.png" alt="Tavoryn" class="brand-image" width="150">
+            </a>
+
+            <!-- MOBILE TOGGLE -->
+            <button
+                class="navbar-toggler custom-toggler"
+                type="button"
+                data-bs-toggle="offcanvas"
+                data-bs-target="#mainNavigation"
+                aria-controls="mainNavigation"
+                aria-label="Open navigation">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+
+            <!-- NAVIGATION DRAWER -->
+            <div
+                class="offcanvas-lg offcanvas-start nav-drawer"
+                tabindex="-1"
+                id="mainNavigation"
+                aria-labelledby="navigationTitle">
+
+                <!-- MOBILE DRAWER HEADER -->
+                <div class="offcanvas-header nav-drawer-header d-lg-none">
+
+                    <a href="index.html" class="brand-logo">
+                        <img src="image/logo_main.png" alt="Tavoryn" class="brand-image" width="100"> 
+                    </a>
+
+                    <button
+                        type="button"
+                        class="drawer-close"
+                        data-bs-dismiss="offcanvas"
+                        data-bs-target="#mainNavigation"
+                        aria-label="Close navigation">
+
+                        <i class="bi bi-x-lg"></i>
+
+                    </button>
+
+                </div>
+
+
+                <div class="offcanvas-body nav-drawer-body">
+
+                    <div class="mobile-nav-intro d-lg-none">
+                        <span>EXPLORE TAVORYN</span>
+                        <h5>Ideas. Intelligence. Growth.</h5>
+                    </div>
+
+
+                    <ul class="navbar-nav mx-auto align-items-lg-center">
+
+                        <li class="nav-item">
+                            <a class="nav-link " href="index.html">
+                                Home
+                            </a>
+                        </li>
+
+
+                        <li class="nav-item">
+                            <a class="nav-link active" href="about.html">
+                                About
+                            </a>
+                        </li>
+
+
+                        <!-- SERVICES MEGA MENU -->
+                        <li class="nav-item dropdown services-dropdown">
+
+                            <a
+                                class="nav-link dropdown-toggle desktop-services-link"
+                                href="services.html"
+                                role="button"
+                                data-bs-toggle="dropdown"
+                                data-bs-auto-close="outside"
+                                aria-expanded="false">
+
+                                Services
+                                <i class="bi bi-chevron-down"></i>
+
+                            </a>
+
+
+                            <!-- DESKTOP MEGA MENU -->
+                            <div class="dropdown-menu mega-menu">
+
+                                <div class="mega-menu-inner">
+
+                                    <!-- LEFT INTRO -->
+                                    <div class="mega-intro">
+
+                                        <span class="mega-eyebrow">
+                                            WHAT WE DO
+                                        </span>
+
+                                        <h3>
+                                            Strategies built around
+                                            <span>real growth.</span>
+                                        </h3>
+
+                                        <p>
+                                            We combine research, digital
+                                            intelligence and strategic
+                                            execution to help businesses
+                                            strengthen their online presence.
+                                        </p>
+
+                                        <a href="services.html" class="mega-explore">
+                                            Explore all services
+                                            <i class="bi bi-arrow-up-right"></i>
+                                        </a>
+
+                                    </div>
+
+
+                                    <!-- MIDDLE SERVICES -->
+                                    <div class="mega-services">
+
+                                        <span class="mega-eyebrow">
+                                            OUR EXPERTISE
+                                        </span>
+
+                                        <a href="services.html#seo" class="mega-service-item">
+
+                                            <span class="mega-service-icon">
+                                                <i class="bi bi-search"></i>
+                                            </span>
+
+                                            <span>
+                                                <strong>Search Engine Optimisation</strong>
+                                                <small>Improve search visibility and organic reach.</small>
+                                            </span>
+
+                                            <i class="bi bi-arrow-up-right service-arrow"></i>
+
+                                        </a>
+
+
+                                        <a href="services.html#content" class="mega-service-item">
+
+                                            <span class="mega-service-icon">
+                                                <i class="bi bi-file-earmark-text"></i>
+                                            </span>
+
+                                            <span>
+                                                <strong>Content Strategy</strong>
+                                                <small>Build meaningful content that connects.</small>
+                                            </span>
+
+                                            <i class="bi bi-arrow-up-right service-arrow"></i>
+
+                                        </a>
+
+
+                                        <a href="services.html#social" class="mega-service-item">
+
+                                            <span class="mega-service-icon">
+                                                <i class="bi bi-share"></i>
+                                            </span>
+
+                                            <span>
+                                                <strong>Social Media Strategy</strong>
+                                                <small>Develop stronger audience relationships.</small>
+                                            </span>
+
+                                            <i class="bi bi-arrow-up-right service-arrow"></i>
+
+                                        </a>
+
+
+                                        <a href="services.html#marketing" class="mega-service-item">
+
+                                            <span class="mega-service-icon">
+                                                <i class="bi bi-megaphone"></i>
+                                            </span>
+
+                                            <span>
+                                                <strong>Digital Marketing</strong>
+                                                <small>Connect campaigns with business objectives.</small>
+                                            </span>
+
+                                            <i class="bi bi-arrow-up-right service-arrow"></i>
+
+                                        </a>
+
+
+                                        <a href="services.html#research" class="mega-service-item">
+
+                                            <span class="mega-service-icon">
+                                                <i class="bi bi-graph-up"></i>
+                                            </span>
+
+                                            <span>
+                                                <strong>Research & Intelligence</strong>
+                                                <small>Make informed decisions through insight.</small>
+                                            </span>
+
+                                            <i class="bi bi-arrow-up-right service-arrow"></i>
+
+                                        </a>
+
+                                    </div>
+
+
+                                    <!-- RIGHT FEATURED SERVICE -->
+                                    <div class="mega-feature">
+
+                                        <div class="mega-feature-image">
+
+                                            <img
+                                                src="image/website/strategy-session.jpg"
+                                                alt="Tavoryn strategic research session">
+
+                                            <span class="mega-feature-tag">
+                                                FEATURED EXPERTISE
+                                            </span>
+
+                                        </div>
+
+                                        <div class="mega-feature-content">
+
+                                            <span>OUR SPECIALIST PRACTICE</span>
+
+                                            <h5>
+                                                Search visibility,
+                                                engineered strategically.
+                                            </h5>
+
+                                            <a href="services.html#seo">
+                                                Discover our SEO approach
+                                                <i class="bi bi-arrow-right"></i>
+                                            </a>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- MOBILE SERVICES ACCORDION -->
+                            <div class="mobile-service-list d-lg-none">
+
+                                <a href="services.html#seo">
+                                    Search Engine Optimisation
+                                </a>
+
+                                <a href="services.html#content">
+                                    Content Strategy
+                                </a>
+
+                                <a href="services.html#social">
+                                    Social Media Strategy
+                                </a>
+
+                                <a href="services.html#marketing">
+                                    Digital Marketing
+                                </a>
+
+                                <a href="services.html#research">
+                                    Research & Intelligence
+                                </a>
+
+                                <a href="services.html" class="view-all-services">
+                                    View all services
+                                    <i class="bi bi-arrow-up-right"></i>
+                                </a>
+
+                            </div>
+
+                        </li>
+
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="research.html">
+                                Research
+                            </a>
+                        </li>
+
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="academy.html">
+                                Academy
+                            </a>
+                        </li>
+
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="case-studies.html">
+                                Case Studies
+                            </a>
+                        </li>
+
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="journal.html">
+                                Journal
+                            </a>
+                        </li>
+
+                    </ul>
+
+
+                    <!-- DESKTOP CONTACT -->
+                    <div class="nav-action d-none d-lg-block">
+
+                        <a href="contact.html" class="nav-contact-btn">
+                            Let's Talk
+                            <i class="bi bi-arrow-up-right"></i>
+                        </a>
+
+                    </div>
+
+
+                    <!-- MOBILE DRAWER FOOTER -->
+                    <div class="mobile-drawer-footer d-lg-none">
+
+                        <span>HAVE A PROJECT IN MIND?</span>
+
+                        <a href="contact.html" class="drawer-contact-btn">
+                            Let's Work Together
+                            <i class="bi bi-arrow-up-right"></i>
+                        </a>
+
+                        <div class="drawer-socials">
+                            <a href="#" aria-label="LinkedIn">
+                                <i class="bi bi-linkedin"></i>
+                            </a>
+
+                            <a href="#" aria-label="Instagram">
+                                <i class="bi bi-instagram"></i>
+                            </a>
+
+                            <a href="#" aria-label="X">
+                                <i class="bi bi-twitter-x"></i>
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+</header>
+
+<main class="about-page">
+
+    <!-- ABOUT HERO -->
+    <section class="about-hero">
+        <div class="container">
+            <div class="row align-items-center g-5">
+
+                <div class="col-lg-6">
+                    <div class="about-hero-copy">
+
+                        <span class="about-eyebrow">
+                            <span></span>
+                            ABOUT TAVORYN
+                        </span>
+
+                        <h1>
+                            Research. Strategic clarity.
+                            <span>Purposeful execution.</span>
+                        </h1>
+
+                        <p class="about-hero-description">
+                            We help businesses build visibility, connect
+                            with relevant audiences and grow sustainably
+                            through research-led digital marketing.
+                        </p>
+
+                        <div class="about-hero-actions">
+                            <a href="contact.html" class="about-btn-primary">
+                                Let's talk
+                                <i class="bi bi-arrow-up-right"></i>
+                            </a>
+
+                            <a href="#who-we-are" class="about-text-link">
+                                Discover Tavoryn
+                                <i class="bi bi-arrow-down"></i>
+                            </a>
+                        </div>
+
+                        <div class="about-hero-note">
+                            <i class="bi bi-check2-circle"></i>
+                            SEO expertise. Strategic thinking. Measured progress.
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="about-hero-visual">
+
+                        <div class="about-hero-image-main">
+                            <img
+                                src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1100&q=85"
+                                alt="Marketing professionals collaborating around a table">
+                        </div>
+
+                        <div class="about-hero-image-small">
+                            <img
+                                src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=700&q=85"
+                                alt="Digital marketing analytics displayed on a screen">
+                        </div>
+
+                        <div class="about-hero-floating">
+                            <span class="about-floating-icon">
+                                <i class="bi bi-search"></i>
+                            </span>
+                            <div>
+                                <strong>Research-led</strong>
+                                <small>Before every recommendation</small>
+                            </div>
+                        </div>
+
+                        <div class="about-hero-decoration"></div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="about-hero-bottom-line"></div>
+    </section>
+
+
+    <!-- WHO WE ARE -->
+    <section class="about-intro section-space" id="who-we-are">
+        <div class="container">
+
+            <div class="row align-items-center g-5">
+
+                <div class="col-lg-5">
+                    <div class="about-intro-visual">
+
+                        <div class="about-intro-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1000&q=85"
+                                alt="A team working together on a business strategy">
+                        </div>
+
+                        <div class="about-intro-image-accent">
+                            <img
+                                src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=650&q=85"
+                                alt="Team members reviewing business research">
+                        </div>
+
+                        <div class="about-intro-caption">
+                            <span>OUR APPROACH</span>
+                            <strong>Understand first. Act with purpose.</strong>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-lg-7">
+                    <div class="about-section-copy about-intro-copy">
+
+                        <span class="about-eyebrow">
+                            <span></span>
+                            WHO WE ARE
+                        </span>
+
+                        <h2>
+                            A specialist agency
+                            <span>with a wider view.</span>
+                        </h2>
+
+                        <p class="about-lead">
+                            Tavoryn is a research-led digital marketing
+                            agency specialising in SEO and strategic content.
+                        </p>
+
+                        <p>
+                            We help businesses build visibility, connect
+                            with relevant audiences and grow sustainably
+                            across digital channels. SEO is our principal
+                            expertise, and we work across the wider digital
+                            marketing discipline.
+                        </p>
+
+                        <p>
+                            We also provide professional training, helping
+                            people and teams develop practical knowledge
+                            across SEO, content strategy, social media and
+                            digital marketing.
+                        </p>
+
+                        <div class="about-founder">
+                            <div class="about-founder-mark">SP</div>
+                            <div>
+                                <strong>Shalom Peter</strong>
+                                <span>Founder, CEO & Lead SEO Strategist</span>
+                            </div>
+                        </div>
+
+                        <div class="about-principle">
+                            <i class="bi bi-quote"></i>
+                            <p>
+                                We investigate before recommending,
+                                strategise before executing and measure
+                                before making claims.
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- PURPOSE / MISSION / VISION -->
+    <section class="about-direction section-space">
+        <div class="container">
+
+            <div class="about-section-heading text-center">
+                <span class="about-eyebrow">
+                    <span></span>
+                    OUR DIRECTION
+                </span>
+
+                <h2>
+                    What guides
+                    <span>our work.</span>
+                </h2>
+
+                <p>
+                    A clear sense of purpose shapes the decisions we make,
+                    the work we deliver and the contribution we aim to make.
+                </p>
+            </div>
+
+            <div class="row g-4 about-direction-grid">
+
+                <div class="col-md-4">
+                    <article class="about-direction-card">
+                        <div class="about-direction-top">
+                            <span>01</span>
+                            <i class="bi bi-compass"></i>
+                        </div>
+
+                        <h3>Our Purpose</h3>
+
+                        <p>
+                            To help businesses make better digital marketing
+                            decisions and build stronger, more sustainable
+                            relationships with their audiences.
+                        </p>
+
+                        <div class="about-direction-line"></div>
+                    </article>
+                </div>
+
+                <div class="col-md-4">
+                    <article class="about-direction-card about-direction-featured">
+                        <div class="about-direction-top">
+                            <span>02</span>
+                            <i class="bi bi-bullseye"></i>
+                        </div>
+
+                        <h3>Our Mission</h3>
+
+                        <p>
+                            To deliver research-informed strategies and
+                            services that improve visibility, strengthen
+                            content and channel performance, and contribute
+                            to meaningful growth.
+                        </p>
+
+                        <div class="about-direction-line"></div>
+                    </article>
+                </div>
+
+                <div class="col-md-4">
+                    <article class="about-direction-card">
+                        <div class="about-direction-top">
+                            <span>03</span>
+                            <i class="bi bi-eye"></i>
+                        </div>
+
+                        <h3>Our Vision</h3>
+
+                        <p>
+                            To become a respected agency known for specialist
+                            SEO, strategic content, original research and
+                            measurable contribution to business growth.
+                        </p>
+
+                        <div class="about-direction-line"></div>
+                    </article>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- VALUES -->
+  
+<section class="about-page-values section-space">
+    <div class="container">
+
+        <div class="row align-items-end about-page-values__heading">
+            <div class="col-lg-7">
+                <span class="about-eyebrow">
+                    <span></span>
+                    OUR VALUES
+                </span>
+
+                <h2>
+                    What we stand for.
+                    <span>And what we won't compromise.</span>
+                </h2>
+            </div>
+
+            <div class="col-lg-5">
+                <p>
+                    Our values are practical standards. They influence
+                    how we investigate, make recommendations, deliver
+                    work and communicate with clients.
+                </p>
+            </div>
+        </div>
+
+        <div class="about-page-values__grid">
+
+            <article class="about-page-values__card about-page-values__card--large">
+                <span class="about-page-values__number">01</span>
+                <div class="about-page-values__icon">
+                    <i class="bi bi-search"></i>
+                </div>
+                <h3>Research before assumptions</h3>
+                <p>
+                    Decisions rest on audience insight, search data
+                    and evidence — not guesswork or convenient assumptions.
+                </p>
+                <span class="about-page-values__watermark">01</span>
+            </article>
+
+            <article class="about-page-values__card">
+                <span class="about-page-values__number">02</span>
+                <div class="about-page-values__icon">
+                    <i class="bi bi-diagram-3"></i>
+                </div>
+                <h3>Strategy before execution</h3>
+                <p>
+                    Activity connects to clear objectives and a
+                    coherent plan.
+                </p>
+            </article>
+
+            <article class="about-page-values__card">
+                <span class="about-page-values__number">03</span>
+                <div class="about-page-values__icon">
+                    <i class="bi bi-clipboard-data"></i>
+                </div>
+                <h3>Evidence and accountability</h3>
+                <p>
+                    Performance is monitored, reported and interpreted
+                    honestly.
+                </p>
+            </article>
+
+            <article class="about-page-values__card">
+                <span class="about-page-values__number">04</span>
+                <div class="about-page-values__icon">
+                    <i class="bi bi-stars"></i>
+                </div>
+                <h3>Quality and usefulness</h3>
+                <p>
+                    Content and campaigns serve real audience needs,
+                    not activity for its own sake.
+                </p>
+            </article>
+
+            <article class="about-page-values__card">
+                <span class="about-page-values__number">05</span>
+                <div class="about-page-values__icon">
+                    <i class="bi bi-arrow-repeat"></i>
+                </div>
+                <h3>Continuous learning</h3>
+                <p>
+                    We adapt as platforms, technology and audience
+                    behaviour change.
+                </p>
+            </article>
+
+            <article class="about-page-values__card about-page-values__card--accent">
+                <span class="about-page-values__number">06</span>
+                <div class="about-page-values__icon">
+                    <i class="bi bi-shield-check"></i>
+                </div>
+                <h3>Integrity</h3>
+                <p>
+                    Recommendations, results and capabilities are
+                    represented accurately.
+                </p>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+
+    <!-- PROCESS -->
+    <section class="about-process section-space">
+        <div class="container">
+
+            <div class="row align-items-center g-5">
+
+                <div class="col-lg-4">
+                    <div class="about-process-intro">
+                        <span class="about-eyebrow">
+                            <span></span>
+                            HOW WE WORK
+                        </span>
+
+                        <h2>
+                            A thoughtful process.
+                            <span>From insight to improvement.</span>
+                        </h2>
+
+                        <p>
+                            Good marketing is not a collection of disconnected
+                            activities. Our process gives every stage a purpose,
+                            from understanding the challenge to learning from
+                            the outcome.
+                        </p>
+
+                        <a href="services.html" class="about-btn-primary">
+                            Explore our services
+                            <i class="bi bi-arrow-up-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-8">
+                    <div class="about-process-steps">
+
+                        <article class="about-process-step">
+                            <div class="about-process-marker">
+                                <span>01</span>
+                            </div>
+                            <div class="about-process-content">
+                                <h3>Discover</h3>
+                                <p>Understand your goals, audience and market.</p>
+                            </div>
+                            <i class="bi bi-compass"></i>
+                        </article>
+
+                        <article class="about-process-step">
+                            <div class="about-process-marker">
+                                <span>02</span>
+                            </div>
+                            <div class="about-process-content">
+                                <h3>Investigate</h3>
+                                <p>Gather search, audience and competitor evidence.</p>
+                            </div>
+                            <i class="bi bi-search"></i>
+                        </article>
+
+                        <article class="about-process-step">
+                            <div class="about-process-marker">
+                                <span>03</span>
+                            </div>
+                            <div class="about-process-content">
+                                <h3>Strategise</h3>
+                                <p>Turn findings into priorities and a practical plan.</p>
+                            </div>
+                            <i class="bi bi-diagram-3"></i>
+                        </article>
+
+                        <article class="about-process-step">
+                            <div class="about-process-marker">
+                                <span>04</span>
+                            </div>
+                            <div class="about-process-content">
+                                <h3>Execute</h3>
+                                <p>Deliver through competent specialists.</p>
+                            </div>
+                            <i class="bi bi-lightning-charge"></i>
+                        </article>
+
+                        <article class="about-process-step">
+                            <div class="about-process-marker">
+                                <span>05</span>
+                            </div>
+                            <div class="about-process-content">
+                                <h3>Measure</h3>
+                                <p>Track performance and report honestly.</p>
+                            </div>
+                            <i class="bi bi-bar-chart-line"></i>
+                        </article>
+
+                        <article class="about-process-step">
+                            <div class="about-process-marker">
+                                <span>06</span>
+                            </div>
+                            <div class="about-process-content">
+                                <h3>Learn & improve</h3>
+                                <p>Refine the work using what the data shows.</p>
+                            </div>
+                            <i class="bi bi-arrow-repeat"></i>
+                        </article>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CAPABILITY AREAS -->
+    <section class="about-capabilities section-space">
+        <div class="container">
+
+            <div class="about-section-heading">
+                <span class="about-eyebrow">
+                    <span></span>
+                    OUR STRUCTURE
+                </span>
+
+                <h2>
+                    Six capability areas.
+                    <span>One connected approach.</span>
+                </h2>
+
+                <p>
+                    These functions define the areas of work that support
+                    our wider digital marketing practice. They may begin as
+                    founder-led functions and grow into dedicated teams as
+                    demand justifies.
+                </p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-6 col-lg-4">
+                    <article class="about-capability-card">
+                        <div class="about-capability-icon">
+                            <i class="bi bi-search"></i>
+                        </div>
+                        <span>CAPABILITY 01</span>
+                        <h3>SEO & Search Strategy</h3>
+                        <p>
+                            Search visibility, technical foundations,
+                            keyword research and search-led growth.
+                        </p>
+                        <a href="services.html#seo" aria-label="Explore SEO and Search Strategy">
+                            <i class="bi bi-arrow-up-right"></i>
+                        </a>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <article class="about-capability-card">
+                        <div class="about-capability-icon">
+                            <i class="bi bi-file-earmark-richtext"></i>
+                        </div>
+                        <span>CAPABILITY 02</span>
+                        <h3>Content & Editorial</h3>
+                        <p>
+                            Useful content planning, article development
+                            and editorial direction.
+                        </p>
+                        <a href="services.html#content" aria-label="Explore Content and Editorial">
+                            <i class="bi bi-arrow-up-right"></i>
+                        </a>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <article class="about-capability-card">
+                        <div class="about-capability-icon">
+                            <i class="bi bi-share"></i>
+                        </div>
+                        <span>CAPABILITY 03</span>
+                        <h3>Social & Digital Channels</h3>
+                        <p>
+                            Platform-specific strategy, content and
+                            audience engagement.
+                        </p>
+                        <a href="services.html#social" aria-label="Explore Social and Digital Channels">
+                            <i class="bi bi-arrow-up-right"></i>
+                        </a>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <article class="about-capability-card">
+                        <div class="about-capability-icon">
+                            <i class="bi bi-megaphone"></i>
+                        </div>
+                        <span>CAPABILITY 04</span>
+                        <h3>Digital Marketing & Campaigns</h3>
+                        <p>
+                            Channel planning, campaign delivery and
+                            performance reporting.
+                        </p>
+                        <a href="services.html#campaigns" aria-label="Explore Digital Marketing and Campaigns">
+                            <i class="bi bi-arrow-up-right"></i>
+                        </a>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <article class="about-capability-card">
+                        <div class="about-capability-icon">
+                            <i class="bi bi-graph-up-arrow"></i>
+                        </div>
+                        <span>CAPABILITY 05</span>
+                        <h3>Research & Intelligence</h3>
+                        <p>
+                            Market, audience and competitor research
+                            that informs better decisions.
+                        </p>
+                        <a href="research.html" aria-label="Explore Research and Intelligence">
+                            <i class="bi bi-arrow-up-right"></i>
+                        </a>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <article class="about-capability-card">
+                        <div class="about-capability-icon">
+                            <i class="bi bi-mortarboard"></i>
+                        </div>
+                        <span>CAPABILITY 06</span>
+                        <h3>Learning & Development</h3>
+                        <p>
+                            Professional training in SEO, content,
+                            social media and digital marketing.
+                        </p>
+                        <a href="academy.html" aria-label="Explore Learning and Development">
+                            <i class="bi bi-arrow-up-right"></i>
+                        </a>
+                    </article>
+                </div>
+
+            </div>
+
+            <div class="about-capability-note">
+                <i class="bi bi-info-circle"></i>
+                <p>
+                    Vetted specialists support delivery. Proposals always
+                    identify which work is handled in-house and which is
+                    partner-supported.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- PROFESSIONAL STANDARDS -->
+    <section class="about-governance section-space">
+        <div class="container">
+
+            <div class="row align-items-center g-5">
+
+                <div class="col-lg-6">
+                    <div class="about-governance-visual">
+                        <img
+                            src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1100&q=85"
+                            alt="Professionals reviewing documents and business plans">
+
+                        <div class="about-governance-overlay">
+                            <span>OUR COMMITMENT</span>
+                            <h3>Professional work. Clear accountability.</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="about-section-copy">
+                        <span class="about-eyebrow">
+                            <span></span>
+                            GOVERNANCE
+                        </span>
+
+                        <h2>
+                            Professional standards
+                            <span>are part of the work.</span>
+                        </h2>
+
+                        <p>
+                            Trust is supported by clear agreements,
+                            responsible handling of information and
+                            accountability at every stage of an engagement.
+                        </p>
+
+                        <div class="about-governance-list">
+
+                            <div>
+                                <i class="bi bi-file-earmark-check"></i>
+                                <p>Written agreements with clear scope, timelines and payment terms.</p>
+                            </div>
+
+                            <div>
+                                <i class="bi bi-lock"></i>
+                                <p>Confidential handling of client, learner and audience data.</p>
+                            </div>
+
+                            <div>
+                                <i class="bi bi-person-check"></i>
+                                <p>Permission before publishing client names, data or case studies.</p>
+                            </div>
+
+                            <div>
+                                <i class="bi bi-patch-check"></i>
+                                <p>Accurate representation of qualifications, capabilities and results.</p>
+                            </div>
+
+                            <div>
+                                <i class="bi bi-clipboard2-check"></i>
+                                <p>Documented approval and quality checks before launch.</p>
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- FINAL CTA -->
+    <section class="about-final-cta">
+        <div class="container">
+
+            <div class="about-final-cta-inner">
+
+                <div>
+                    <span class="about-eyebrow">
+                        <span></span>
+                        NEXT STEP
+                    </span>
+
+                    <h2>
+                        Want to know if we're
+                        <span>the right fit?</span>
+                    </h2>
+
+                    <p>
+                        Tell us what you're trying to achieve.
+                        We'll reply with honest next steps.
+                    </p>
+                </div>
+
+                <div class="about-final-cta-actions">
+                    <a href="contact.html" class="about-btn-light">
+                        Start a conversation
+                        <i class="bi bi-arrow-up-right"></i>
+                    </a>
+
+                    <a href="tel:09054723920" class="about-phone-link">
+                        <i class="bi bi-telephone"></i>
+                        0905 472 3920
+                    </a>
+                </div>
+
+                <div class="about-cta-decoration"></div>
+
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<
+
+<!-- ==========================================
+     FOOTER
+=========================================== -->
+
+<!-- ==========================================
+     TAVORYN LIGHT FOOTER — REFERENCE LAYOUT
+=========================================== -->
+<footer class="tav-footer-v2" id="footer">
+
+    <div class="container">
+
+        <!-- Top row: Brand and newsletter -->
+        <div class="tav-footer-v2-top">
+
+            <div class="tav-footer-v2-brand">
+                <a href="index.html" class="tav-footer-v2-logo">
+                    <img src="image/logo_main.png" alt="Tavoryn">
+                </a>
+
+                <p>
+                    A research-led digital marketing agency specialising
+                    in SEO and strategic content. Understanding visibility.
+                    Engineering growth.
+                </p>
+            </div>
+
+
+            <div class="tav-footer-v2-newsletter">
+                <h3>Stay informed.</h3>
+
+                <p>
+                    Get useful ideas on search, content and digital growth.
+                </p>
+
+                <!-- Connect this form to your newsletter provider before launch. -->
+                <form class="tav-footer-v2-form" action="#" method="post">
+                    <label class="visually-hidden" for="tav-footer-email">
+                        Your email address
+                    </label>
+
+                    <input
+                        type="email"
+                        id="tav-footer-email"
+                        name="email"
+                        placeholder="Enter your email address"
+                        required>
+
+                    <button type="submit">
+                        Subscribe
+                        <i class="bi bi-arrow-up-right"></i>
+                    </button>
+                </form>
+
+                <small>
+                    By subscribing, you agree to our
+                    <a href="privacy.html">Privacy Policy</a>.
+                </small>
+            </div>
+
+        </div>
+
+
+        <div class="tav-footer-v2-divider"></div>
+
+
+        <!-- Bottom navigation columns -->
+        <div class="tav-footer-v2-links">
+
+            <div class="tav-footer-v2-group">
+                <h4>Company</h4>
+
+                <a href="index.html">Home</a>
+                <a href="about.html">About us</a>
+                <a href="services.html">Our services</a>
+                <a href="case-studies.html">Case studies</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+
+            <div class="tav-footer-v2-group">
+                <h4>Services</h4>
+
+                <a href="services.html#seo">Search Engine Optimisation</a>
+                <a href="services.html#content">Content Strategy</a>
+                <a href="services.html#social">Social Media Strategy</a>
+                <a href="services.html#campaigns">Digital Campaigns</a>
+                <a href="services.html#strategy">Research & Strategy</a>
+            </div>
+
+
+            <div class="tav-footer-v2-group">
+                <h4>Marketing Tags</h4>
+
+                <a href="journal.html">Search Visibility</a>
+                <a href="journal.html">SEO Insights</a>
+                <a href="journal.html">Content Marketing</a>
+                <a href="journal.html">Digital Strategy</a>
+                <a href="journal.html">Social Media Growth</a>
+            </div>
+
+
+            <div class="tav-footer-v2-group">
+                <h4>Quick Links</h4>
+
+                <a href="research.html">Research</a>
+                <a href="academy.html">Academy</a>
+                <a href="journal.html">Journal</a>
+                <a href="contact.html">Let's talk</a>
+                <a href="privacy.html">Privacy Policy</a>
+            </div>
+
+
+            <div class="tav-footer-v2-group tav-footer-v2-contact">
+                <h4>Get in Touch</h4>
+
+                <a href="tel:09054723920">
+                    <i class="bi bi-telephone"></i>
+                    <span>0905 472 3920</span>
+                </a>
+
+                <a href="tel:08022647362">
+                    <i class="bi bi-telephone"></i>
+                    <span>0802 264 7362</span>
+                </a>
+
+                <a href="mailto:ttavoryn@gmail.com">
+                    <i class="bi bi-envelope"></i>
+                    <span>ttavoryn@gmail.com</span>
+                </a>
+
+                <a href="contact.html">
+                    <i class="bi bi-chat-dots"></i>
+                    <span>Send an enquiry</span>
+                </a>
+            </div>
+
+        </div>
+
+
+        <!-- Copyright and social links -->
+        <div class="tav-footer-v2-bottom">
+
+            <p>
+                © 2026 Tavoryn. All rights reserved.
+            </p>
+
+            <div class="tav-footer-v2-socials">
+                <a href="#" aria-label="LinkedIn">
+                    <i class="bi bi-linkedin"></i>
+                </a>
+
+                <a href="#" aria-label="Instagram">
+                    <i class="bi bi-instagram"></i>
+                </a>
+
+                <a href="#" aria-label="Facebook">
+                    <i class="bi bi-facebook"></i>
+                </a>
+
+                <a href="#" aria-label="YouTube">
+                    <i class="bi bi-youtube"></i>
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+</footer>
+
+
+
+
+
+
+        </main>
+
+    </div>
+
+    
+
+<!-- =========================================
+     MOBILE BOTTOM NAVIGATION
+========================================= -->
+
+<nav class="mobile-bottom-nav d-lg-none" aria-label="Mobile navigation">
+
+    <a href="index.html" class="bottom-nav-item active">
+
+        <span class="bottom-nav-icon">
+            <i class="bi bi-house-door"></i>
+        </span>
+
+        <span>Home</span>
+
+    </a>
+
+
+    <a href="services.html" class="bottom-nav-item">
+
+        <span class="bottom-nav-icon">
+            <i class="bi bi-grid"></i>
+        </span>
+
+        <span>Services</span>
+
+    </a>
+
+
+    <a href="research.html" class="bottom-nav-item">
+
+        <span class="bottom-nav-icon">
+            <i class="bi bi-journal-richtext"></i>
+        </span>
+
+        <span>Research</span>
+
+    </a>
+
+
+    <a href="academy.html" class="bottom-nav-item">
+
+        <span class="bottom-nav-icon">
+            <i class="bi bi-mortarboard"></i>
+        </span>
+
+        <span>Academy</span>
+
+    </a>
+
+
+    <button
+        type="button"
+        class="bottom-nav-item bottom-more-btn"
+        data-bs-toggle="offcanvas"
+        data-bs-target="#mainNavigation"
+        aria-controls="mainNavigation">
+
+        <span class="bottom-nav-icon">
+            <i class="bi bi-grid-3x3-gap"></i>
+        </span>
+
+        <span>More</span>
+
+    </button>
+
+</nav>
+    <!-- BOOTSTRAP JAVASCRIPT -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -438,3 +438,211 @@ document.addEventListener("DOMContentLoaded", () => {
         revealObserver.observe(item);
     });
 });
+
+/* =========================================
+   TAVORYN — SECTION REVEAL
+========================================= */
+
+document.addEventListener("DOMContentLoaded", () => {
+    const revealItems = document.querySelectorAll("[data-tav-reveal]");
+
+    if (!("IntersectionObserver" in window)) {
+        revealItems.forEach(item => {
+            item.classList.add("tav-revealed");
+        });
+        return;
+    }
+
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+            if (!entry.isIntersecting) return;
+
+            entry.target.classList.add("tav-revealed");
+            observer.unobserve(entry.target);
+        });
+    }, {
+        threshold: 0.12,
+        rootMargin: "0px 0px -30px 0px"
+    });
+
+    revealItems.forEach((item, index) => {
+        item.style.transitionDelay = `${Math.min(index % 4, 3) * 70}ms`;
+        revealObserver.observe(item);
+    });
+});
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    /* =====================================
+       FAQ ACCORDION
+    ===================================== */
+
+    const faqItems = document.querySelectorAll(".tav-faq-item");
+
+    faqItems.forEach(function (item) {
+        const button = item.querySelector(".tav-faq-question");
+
+        button.addEventListener("click", function () {
+            const isOpen = item.classList.contains("is-open");
+
+            // Close the other questions in this column.
+            const column = item.closest(".tav-faq-column");
+
+            column.querySelectorAll(".tav-faq-item").forEach(function (other) {
+                other.classList.remove("is-open");
+
+                const otherButton = other.querySelector(".tav-faq-question");
+                otherButton.setAttribute("aria-expanded", "false");
+            });
+
+            // Toggle the selected question.
+            if (!isOpen) {
+                item.classList.add("is-open");
+                button.setAttribute("aria-expanded", "true");
+            }
+        });
+    });
+
+
+    /* =====================================
+       THREE-CARD AUTO-MOVING CAROUSEL
+    ===================================== */
+
+    const carousel = document.querySelector(".tav-explore-section");
+
+    if (carousel) {
+        const track = carousel.querySelector(".tav-carousel-track");
+        const previousButton = carousel.querySelector(".tav-carousel-prev");
+        const nextButton = carousel.querySelector(".tav-carousel-next");
+        const progressBar = carousel.querySelector(".tav-carousel-progress-bar");
+
+        const originalCards = Array.from(track.children);
+
+        if (originalCards.length > 1) {
+
+            const reducedMotion = window.matchMedia(
+                "(prefers-reduced-motion: reduce)"
+            );
+
+            let autoSlide;
+            let isAnimating = false;
+            let currentIndex = 0;
+
+            // Duplicate cards for a continuous carousel.
+            originalCards.forEach(function (card) {
+                track.appendChild(card.cloneNode(true));
+            });
+
+            function getStepWidth() {
+                const firstCard = track.querySelector(".tav-explore-card");
+                const styles = window.getComputedStyle(track);
+                const gap = parseFloat(styles.columnGap) || 0;
+
+                return firstCard.getBoundingClientRect().width + gap;
+            }
+
+            function updateProgress() {
+                const percentage = 100 / originalCards.length;
+
+                progressBar.style.width = percentage + "%";
+                progressBar.style.transform =
+                    "translateX(" + (currentIndex * 100) + "%)";
+            }
+
+            function moveCarousel(direction) {
+                if (isAnimating) return;
+
+                isAnimating = true;
+
+                const step = getStepWidth();
+
+                if (direction === "next") {
+                    currentIndex = (currentIndex + 1) % originalCards.length;
+
+                    track.style.transition = "transform .65s ease";
+                    track.style.transform = "translateX(-" + step + "px)";
+
+                    window.setTimeout(function () {
+                        track.appendChild(track.firstElementChild);
+
+                        track.style.transition = "none";
+                        track.style.transform = "translateX(0)";
+
+                        updateProgress();
+                        isAnimating = false;
+                    }, 670);
+
+                } else {
+                    track.style.transition = "none";
+
+                    track.insertBefore(
+                        track.lastElementChild,
+                        track.firstElementChild
+                    );
+
+                    track.style.transform = "translateX(-" + step + "px)";
+
+                    // Force layout before starting the transition.
+                    track.offsetHeight;
+
+                    currentIndex =
+                        (currentIndex - 1 + originalCards.length) %
+                        originalCards.length;
+
+                    track.style.transition = "transform .65s ease";
+                    track.style.transform = "translateX(0)";
+
+                    window.setTimeout(function () {
+                        updateProgress();
+                        isAnimating = false;
+                    }, 670);
+                }
+            }
+
+            function startAutoSlide() {
+                stopAutoSlide();
+
+                if (reducedMotion.matches) return;
+
+                autoSlide = window.setInterval(function () {
+                    moveCarousel("next");
+                }, 4500);
+            }
+
+            function stopAutoSlide() {
+                if (autoSlide) {
+                    window.clearInterval(autoSlide);
+                    autoSlide = null;
+                }
+            }
+
+            nextButton.addEventListener("click", function () {
+                moveCarousel("next");
+                startAutoSlide();
+            });
+
+            previousButton.addEventListener("click", function () {
+                moveCarousel("previous");
+                startAutoSlide();
+            });
+
+            // Pause automatic movement while the user interacts.
+            carousel.addEventListener("mouseenter", stopAutoSlide);
+            carousel.addEventListener("mouseleave", startAutoSlide);
+
+            carousel.addEventListener("focusin", stopAutoSlide);
+            carousel.addEventListener("focusout", startAutoSlide);
+
+            reducedMotion.addEventListener("change", startAutoSlide);
+
+            window.addEventListener("resize", function () {
+                track.style.transition = "none";
+                track.style.transform = "translateX(0)";
+            });
+
+            updateProgress();
+            startAutoSlide();
+        }
+    }
+
+});
